@@ -1,0 +1,3 @@
+﻿  speechManager.cpp
+D:\studyCode\C++\project\speech_contest\speech_contest\speech_contest\speechManager.cpp(303,20): warning C4018: “<”: 有符号/无符号不匹配
+  speech_contest.vcxproj -> D:\studyCode\C++\project\speech_contest\speech_contest\Debug\speech_contest.exe
